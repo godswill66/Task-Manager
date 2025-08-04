@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <link rel="stylesheet" href="index.css">
+  <body>
+    <div class="container">
+      <h1>Task Manager</h1>
+
+      <form id="taskForm">
+        <input type="text" id="title" placeholder="Task Title" required />
+        <input
+          type="text"
+          id="description"
+          placeholder="Description (hidden)"
+          required
+        />
+        <input type="text" id="deadline" required />
+        <input
+          type="text"
+          id="category"
+          placeholder="category (e.g., work, personal)"
+        />
+        <button type="submite">Add task</button>
+      </form>
+
+      <h2>Task</h2>
+      <ul id="taskList"></ul>
+
+      <h2>categories</h2>
+      <ul id="categoryList"></ul>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
